@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก - Thai Thai HTML</title>
+</head>
+<body>
+
+  <h1>สมัครสมาชิก Thai Thai</h1>
+  <p>เริ่มต้นใช้งานฟรี · โปรดยืนยันเบอร์โทรก่อนสมัคร</p>
+
+  <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+    <fieldset>
+      <p>
+        <label for="phone">เบอร์โทรศัพท์ *</label><br>
+  <input type="tel" id="phone" name="phone"
+         placeholder="0123456789"
+         required maxlength="10"
+         pattern="0[0-9]{9}"
+         title="กรุณากรอกเบอร์โทรศัพท์มือถือ 10 หลัก (ขึ้นต้นด้วย 0)"required autocomplete="phone">
+         <button type="button">ส่ง OTP</button>
+      </p>
+    </fieldset>
+    <fieldset>
+      <p>
+        <label for="fullname">ชื่อ-นามสกุล *</label><br>
+        <input type="text" id="fullname" name="fullname"
+               placeholder ="เช่น แดง ชื่นใจ"required autocomplete="fullname">
+      </p>
+      <p>
+        <label for="birthdate">วันเกิด</label><br>
+        <input type="date" id="birthdate" name="birthdate"
+               min="1950-01-01" max="2010-12-31">
+      </p>
+      <p>     
+        <label for="major">เพศ *</label><br>
+        <select id="major" name="major" required>
+          <option value="">-- เลือกเพศ --</option>
+            <option value="it">ชาย</option>
+            <option value="cs">หญิง</option>
+            <option value="cs">ไม่ระบุ</option>
+        </select>
+          
+      </p>
+
+      <p>
+        <label for="username">ชื่อผู้ใช้ *</label><br>
+        <input type="text" id="username" name="username"
+               placeholder="เช่น koala8017"
+               required minlength="4" maxlength="20"
+               pattern="[a-zA-Z0-9_]+"
+               title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว" required autocomplete="username">
+      </p>
+
+      <p>
+        <label for="email">อีเมล *</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="you@gmail.com" required autocomplete="email">
+      </p>
+    </fieldset>
+    <fieldset>
+      <p>
+        <label for="password">รหัสผ่าน *</label><br>
+        <input type="password" id="password" name="password"
+               required minlength="8" autocomplete="new-password">
+      </p>
+      <p>
+        <label for="comfirm_password">ยืนยันรหัสผ่าน *</label><br>
+        <input type="password" id="comfirm_password" name="comfirm_password"
+               required minlength="8" autocomplete="new-password" required autocomplete="comfirm_password">
+      </p>
+      <br>
+      <p class="referral-group">
+      <label for="referral_code">
+        รหัสผู้แนะนำ <span class="hint-text">(ถ้ามี - ใส่ภายหลังได้ในหน้าบัญชี)</span>
+      </label><br>
+        <input type="text" id="referral_code" name="referral_code"
+         placeholder="เช่น K7M2QX"
+         maxlength="10">
+    </p>
+    <br>
+    <p>
+        <label for="storename">ชื่อร้านค้า *</label><br>
+        <input type="text" id="storename" name="storename"
+               placeholder ="เช่น แดง ชื่นใจ"required autocomplete="storename">
+      </p>
+
+    </fieldset>
+
+    <input type="hidden" name="source" value="html-class">
+
+    <p>
+      <input type="checkbox" id="accept" name="accept" value="yes" required>
+      <label for="accept">ข้าพเจ้าอ่านและยอมรับ<a href="#" target="_blank"> ข้อกำหนดการใช้บริการ</a>และ<a href="#" target="_blank">นโยบายความเป็นส่วนตัว</a>ของ ECO Commerce
+ </label>
+    </p>
+
+    <p>
+      <button type="submit">ยืนยันการสมัครสมาชิก</button>
+    </p>
+  </form>
+
+</body>
+</html>
